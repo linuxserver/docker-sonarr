@@ -161,6 +161,6 @@ ssl_client                                                   1.37.0-r32        a
 tzdata                                                       2026f-r0          apk                      
 utmps-libs                                                   0.1.3.3-r0        apk                      
 xmlstarlet                                                   1.6.1-r2          apk                      
-xz-libs                                                      5.8.4-r0          apk                      
+xz-libs                                                      5.8.5-r0          apk                      
 zlib                                                         1.4-r0            apk                      
 zstd-libs                                                    1.6.0-r1          apk                      
