@@ -156,7 +156,7 @@ runtimepack.Microsoft.NETCore.App.Runtime.linux-musl-x64     10.0.15           d
 scanelf                                                      1.3.9-r1          apk                      
 shadow                                                       4.20.4-r0         apk                      
 skalibs-libs                                                 2.15.0.0-r0       apk                      
-sqlite-libs                                                  3.53.4-r0         apk                      
+sqlite-libs                                                  3.54.1-r0         apk                      
 ssl_client                                                   1.37.0-r32        apk                      
 tzdata                                                       2026f-r0          apk                      
 utmps-libs                                                   0.1.3.3-r0        apk                      
