@@ -1,5 +1,4 @@
 NAME                                                         VERSION           TYPE                    
-BouncyCastle.Cryptography                                    2.7.0             dotnet  (+6 duplicates)  
 Dapper                                                       2.1.100           dotnet  (+6 duplicates)  
 Diacritical.Net                                              1.0.5             dotnet  (+8 duplicates)  
 DryIoc.Microsoft.DependencyInjection                         6.2.0             dotnet  (+1 duplicate)   
@@ -18,7 +17,7 @@ Ical.Net                                                     5.2.4             d
 ImpromptuInterface                                           8.1.0             dotnet  (+4 duplicates)  
 Instances                                                    3.1.0             dotnet  (+6 duplicates)  
 Lib.Harmony                                                  2.4.3             dotnet  (+1 duplicate)   
-MailKit                                                      4.18.2            dotnet  (+6 duplicates)  
+MailKit                                                      5.0.0             dotnet  (+6 duplicates)  
 Microsoft.AspNetCore.Authentication.OpenIdConnect            10.0.16           dotnet  (+4 duplicates)  
 Microsoft.Bcl.Cryptography                                   10.0.16           dotnet  (+4 duplicates)  
 Microsoft.Extensions.Configuration                           10.0.16           dotnet  (+1 duplicate)   
@@ -49,14 +48,14 @@ Microsoft.Extensions.Logging.EventSource                     10.0.16           d
 Microsoft.Extensions.Options                                 10.0.16           dotnet  (+1 duplicate)   
 Microsoft.Extensions.Options.ConfigurationExtensions         10.0.16           dotnet  (+1 duplicate)   
 Microsoft.Extensions.Primitives                              10.0.16           dotnet  (+1 duplicate)   
-Microsoft.IdentityModel.Abstractions                         8.19.2            dotnet  (+4 duplicates)  
-Microsoft.IdentityModel.JsonWebTokens                        8.19.2            dotnet  (+4 duplicates)  
-Microsoft.IdentityModel.Logging                              8.19.2            dotnet  (+4 duplicates)  
-Microsoft.IdentityModel.Protocols                            8.19.2            dotnet  (+4 duplicates)  
-Microsoft.IdentityModel.Protocols.OpenIdConnect              8.19.2            dotnet  (+4 duplicates)  
-Microsoft.IdentityModel.Tokens                               8.19.2            dotnet  (+4 duplicates)  
+Microsoft.IdentityModel.Abstractions                         8.26.0            dotnet  (+4 duplicates)  
+Microsoft.IdentityModel.JsonWebTokens                        8.26.0            dotnet  (+4 duplicates)  
+Microsoft.IdentityModel.Logging                              8.26.0            dotnet  (+4 duplicates)  
+Microsoft.IdentityModel.Protocols                            8.26.0            dotnet  (+4 duplicates)  
+Microsoft.IdentityModel.Protocols.OpenIdConnect              8.26.0            dotnet  (+4 duplicates)  
+Microsoft.IdentityModel.Tokens                               8.26.0            dotnet  (+4 duplicates)  
 Microsoft.OpenApi                                            2.7.5             dotnet  (+3 duplicates)  
-MimeKit                                                      4.18.2            dotnet  (+6 duplicates)  
+MimeKit.Core                                                 5.0.0             dotnet  (+6 duplicates)  
 MiniProfiler.AspNetCore                                      4.5.4             dotnet  (+6 duplicates)  
 MiniProfiler.AspNetCore.Mvc                                  4.5.4             dotnet  (+1 duplicate)   
 MiniProfiler.Shared                                          4.5.4             dotnet  (+6 duplicates)  
@@ -95,14 +94,14 @@ Swashbuckle.AspNetCore.Swagger                               10.3.1            d
 Swashbuckle.AspNetCore.SwaggerGen                            10.3.1            dotnet  (+3 duplicates)  
 System.Data.SQLite                                           2.0.5             dotnet  (+8 duplicates)  
 System.Diagnostics.EventLog                                  10.0.16           dotnet  (+1 duplicate)   
-System.IdentityModel.Tokens.Jwt                              8.19.2            dotnet  (+4 duplicates)  
+System.IdentityModel.Tokens.Jwt                              8.26.0            dotnet  (+4 duplicates)  
 System.ServiceProcess.ServiceController                      10.0.16           dotnet  (+8 duplicates)  
 acl-libs                                                     2.3.2-r1          apk                      
 alpine-baselayout                                            3.7.2-r1          apk                      
 alpine-baselayout-data                                       3.7.2-r1          apk                      
 alpine-keys                                                  2.6-r0            apk                      
 alpine-release                                               3.24.4-r0         apk                      
-apk-tools                                                    3.0.13-r0         apk                      
+apk-tools                                                    3.0.15-r0         apk                      
 bash                                                         5.3.9-r1          apk                      
 brotli-libs                                                  1.2.1-r0          apk                      
 busybox                                                      1.37.0-r35        apk                      
@@ -123,7 +122,7 @@ jq                                                           1.8.2-r0          a
 keyutils-libs                                                1.6.3-r4          apk                      
 krb5-conf                                                    1.0-r2            apk                      
 krb5-libs                                                    1.22.5-r0         apk                      
-libapk                                                       3.0.13-r0         apk                      
+libapk                                                       3.0.15-r0         apk                      
 libattr                                                      2.5.2-r2          apk                      
 libbsd                                                       0.12.2-r0         apk                      
 libcom_err                                                   1.47.4-r0         apk                      
